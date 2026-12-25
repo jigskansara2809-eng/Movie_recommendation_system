@@ -110,7 +110,8 @@ streamlit run app.py
 
 ## 📸 Application Screenshots
 
-*Add screenshots of the Streamlit application here.*
+
+screenshots/Movie-recommendation-screenshot1.png.jpg
 
 ## 📚 Skills Demonstrated
 
